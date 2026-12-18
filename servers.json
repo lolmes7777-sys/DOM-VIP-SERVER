@@ -1,0 +1,18 @@
+{
+  "servers": [
+    {
+      "name": "DOM VIP SERVER 1",
+      "country": "Singapore",
+      "flag": "🇸🇬",
+      "status": "active",
+      "protocol": "VLESS"
+    },
+    {
+      "name": "DOM VIP SERVER 2",
+      "country": "Thailand",
+      "flag": "🇹🇭",
+      "status": "active",
+      "protocol": "VMESS"
+    }
+  ]
+}
